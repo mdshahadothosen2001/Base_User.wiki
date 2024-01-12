@@ -126,7 +126,7 @@ Users can login with this one time password and then change password.
 
 
 ### In conclusion, <br/>
-Base_User is a JWT authentication system service where users can easily take APIs action. Can login to another related second-PROJECT-NAME project with Base_User JWT access token.
+Base_User is a JWT authentication system service where users can easily take APIs action. Can login to another related projects with Base_User JWT access token in this distribution services.
 
 
 
