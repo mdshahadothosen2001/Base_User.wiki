@@ -95,7 +95,7 @@ Let's discuss about the APIs which implemented in this Base_User used JWT authen
    - For subsequent requests to protected APIs, the client includes the JWT in the Authorization header.
    - DRF's `authentication` and `permission` classes are configured to verify and extract user information from the JWT.
    - Only authenticated users with a valid JWT are allowed access.
-   - user can login with access token API is `http://localhost:8000/user/home/` and method is get.
+   - user can login with access token API is `http://localhost:8000/user/token/login/` and method is get.
 
 6. Change password:
    - Users can change their password when they login.
@@ -103,7 +103,7 @@ Let's discuss about the APIs which implemented in this Base_User used JWT authen
 ![Loading reset password API picture](https://github.com/mdshahadothosen2001/repo.db/blob/main/db/Base_User-Project-wiki-db/resest-password.png)
 
    - Reset API is 
-`http://localhost:8000/user/reset/` with new_password json form and method is PATCH.
+`http://localhost:8000/user/password/reset/` with new_password json form and method is PATCH.
 
 7. Recover password:
    - Users can recover password when user forgotten their password.
@@ -113,15 +113,15 @@ Users can login with this one time password and then change password.
 ![Loading recover password API picture](https://github.com/mdshahadothosen2001/repo.db/blob/main/db/Base_User-Project-wiki-db/recover-password.png)
 
    - Recover API is with phone_number and email
-`http://localhost:8000/user/forgotten/` and method is PATCH.
+`http://localhost:8000/user/password/forgotten/` and method is PATCH.
 8. Resend OTP:
    - When over account validation OTP then users can resend OTP.
    - Resend OTP API is 
-`http://localhost:8000/user/resend/` and method is PATCH.
+`http://localhost:8000/otp/resend/` and method is PATCH.
 
 9. Update user information:
    - Update profile API is
-`http://localhost:8000/user/profile-update/` with information (e.g., first_name, last_name, …) and method is PATCH.
+`http://localhost:8000/user/profile/update/` with information (e.g., first_name, last_name, gender …) and method is PATCH.
 
 
 
