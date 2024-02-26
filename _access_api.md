@@ -1,5 +1,5 @@
 ## See all Base_User provides APIs
-0. GET method 'http://localhost:8000' API for see all APIs.
+0. GET method 'http://localhost:8000/user/' API for see all APIs.
 
 If you set email and email-app password in email_host_data then sent otp and recovery password to user email. Otherwise can see at terminal.
 
