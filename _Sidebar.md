@@ -7,4 +7,4 @@
 
 * [Run Service](https://github.com/mdshahadothosen2001/Base_User/blob/main/README.md)
 
-* [Access APIs](https://github.com/mdshahadothosen2001/Base_User/wiki/_access_api)
+* [APIs Documentation](https://documenter.getpostman.com/view/2sA2xb5aS4?version=latest)
