@@ -1,9 +1,9 @@
-_**Base User API Documentation**_
+# Base User API Documentation
 
-_For more information and detailed documentation about Base User APIs, please visit the sidebar. _
+For more information and detailed documentation about Base User APIs, please visit the sidebar.
 
-_If you have any questions, concerns, or feedback, please contact._
+If you have any questions, concerns, or feedback, please contact.
 
-_© 2024 Base User. All rights reserved. _
+© 2024 Base User. All rights reserved.
 
 Thank You for reading.
